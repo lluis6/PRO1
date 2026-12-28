@@ -10,3 +10,4 @@ credenciales.txt
 *.out
 *.dSYM/
 soluciones/**/base
+._*
