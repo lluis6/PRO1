@@ -1,0 +1,299 @@
+01 - PRO1 2026-2027 Q1
+  01 - First contact
+    @ X81892_en C++ Expression Evaluation Quiz
+    @ X64734_ca Hola i Adeu!
+  02 - Introduction
+      X71570_ca Diferència de dos enters
+      P99182_es Promedio
+      X54725_ca Mínim de dos enters
+      X59678_ca Mínim de tres enters diferents
+      X89070_ca Suma del mínim i el màxim de tres enters
+      X65880_ca Lletra o numero?
+      P98960_ca Majúscules i minúscules
+      P42042_ca Classificació de caràcters (1)
+      P66529_ca Interessos (2)
+      P51126_ca Intervals (1)
+      P56559_ca Intervals (2)
+      P89265_ca Intervals (3)
+      P48107_ca Divisió entera i residu de dos naturals
+      P70955_ca Quants segons són?
+      P34279_ca Suma d'un segon
+      P61634_ca Anys de traspàs
+      P37469_ca Descomposició horària (1)
+      P51352_es Elementos
+      P57315_es ABC
+  03 - Iterations 1
+      P37500_ca Primers nombres
+      P59539_ca Nombres harmònics (1)
+      P59875_ca Cap avall
+      P97969_ca Comptant as (1)
+      P97156_ca Nombres en un interval
+      P28754_ca Número del revés en binari
+      P60816_ca Número del revés en hexadecimal
+      P55622_ca Nombre de dígits (1)
+      P74398_es Número de cifras
+      P50327_ca Número del revés
+      X50286_ca Quàntes hola?
+      P39057_ca Càlcul d'àrees
+      P67723_ca Màxim comú divisor
+      P29448_ca Dates correctes
+      P85370_ca Interessos (1)
+      P38614_ca Control C201A
+      P64976_ca Control C201B
+      P34451_ca Control C201C
+      P65171_ca Control C202B
+      P12943_ca Control C202C
+      P27341_ca Control C202D
+      P32046_ca Control C202F
+      P35547_ca Diumenges de Pasqua
+      X32391_ca Assignació (2)
+      P79784_ca Moviments en el pla
+      X36722_en Exchange rates
+      X80452_ca Segells
+  04 - Iterations 2
+      P79817_ca Potències
+      X08783_ca Quàntes xifres?
+      X01646_ca Suma de dígits (2)
+      P29973_ca Triangle
+      P32533_ca Control C202E
+    @ P87198_ca Octàgons facilets
+      P42280_ca Tauler d'escacs (1)
+      P13623_ca Tauler d'escacs (2)
+      P19991_ca Tauler d'escacs (3)
+      X29759_ca Tauler d'escacs (4)
+      P80660_ca La seqüència de Collatz
+      P58153_ca Nombres harmònics (2)
+      X26853_ca Rectangles (1)
+      X59091_ca Rectangles (2)
+      P61061_ca Producte de dígits
+      P87323_ca Rectangles diagonals
+    @ X84338_ca Suma de meitats d'un número relacionades
+    @ X98097_ca Posicions senars i parelles relacionades
+    @ P96767_ca Avaluació de polinomis (1)
+  05 - Functions
+      P79048_ca Funcions de segon grau (1)
+      P37760_ca Trigonometria
+    @ X04437_ca Distància a l'origen
+    @ P65437_ca Intercanvi
+    @ X51086_ca Funció per la diferència de dos nombres
+      X46340_ca Funció per la suma del mínim i el màxim de tres enters
+    @ P57846_ca Màxim de dos enters
+      P73231_ca Màxim de quatre enters
+    @ P58459_ca Dates vàlides
+    @ P95401_ca Funció per als anys de traspàs
+    @ P18777_ca Dia de la setmana
+    @ P29786_ca Funció per a les potències de 3
+    @ P57474_ca Factorial iteratiu
+    @ P88790_ca Màxim comú divisor iteratiu
+    @ P96564_ca Mínim comú múltiple
+    @ P57852_ca Màxim comú divisor de quatre
+    @ P22654_ca Descomposició horària (2)
+    @ P58653_ca Classificació de caràcters (2)
+    @ P55722_ca Nombre de dígits iteratiu
+      P77686_ca Capicues
+    @ P34091_ca Nombres perfectes
+    @ P26492_ca Nombres equilibrats
+    @ X00639_ca Comparant fraccions
+    @ X97024_ca Nombre de zeros al factorial
+  06 - Sequence basics
+    @ X23111_en Order two strings
+      X25841_ca Suma d'enters
+    @ P67454_ca Comptant as (2)
+    @ P75149_ca Buscant una a
+      P79784_ca Moviments en el pla
+    @ P89078_ca Primera posició
+      P32046_ca Control C202F
+    @ P39225_ca I-èsim (1)
+    @ P65103_ca I-èsim (3)
+    @ P48713_ca Primalitat
+      P31111_ca Parèntesis
+    @ P23001_ca Paraules consecutives repetides
+      P12061_ca Paraules entre altres dues
+    @ P89872_ca Segona paraula màxima
+    @ P39308_ca Divisors en ordre
+      X19883_ca Codificadió amb xifra 3 girada
+  07 - Sequence extension
+    @ P17179_ca Mesures estadístiques
+      P90620_ca La Pica d'Estats
+    @ P71753_ca Màxim de cada seqüència
+      P73501_ca Parells creixents
+    @ P35957_ca Dígits centrals
+    @ P89979_ca Línies ordenades (1)
+    @ P49603_ca Línies ordenades (2)
+    @ P87523_ca Hola-adéu
+  08 - Exercicis de Consolidació per al Parcial
+    # Alternatives
+      X81984_ca Donats tres nombres, comprova si algun d'ells és igual al promig dels altres dos
+      X13786_ca Sembles més jove
+      X43287_ca Nombres Doblegats
+      X29232_ca Donats quatre enters, comprovar que dos son iguals i dos son diferents
+    @ X66638_ca Primer digits senars (1,3,5,7,9), després dígits parells positius (2,4,6,8)
+    @ X40685_ca Comparant resultats d'operacions
+    # Iteracions
+    @ X69165_ca Equacions sobre dígits.
+    @ X45181_ca Generant trenes
+      X15492_ca Sumar 1 als dígits parells
+      X78797_ca Generant ziga-zaga
+    @ X81846_ca Icones ASCII
+    @ X46364_ca Dibuixant A's
+    # Seqüències
+    @ X98718_ca Primer submot repetit de mida 3
+    @ X25987_ca Nombre de pics en números d'entrada
+    @ X65175_ca Algun nombre capicua
+      X64929_ca Felicitat i Tristesa (1)
+    @ X44801_ca Tobogans
+    @ X49928_ca Quantes frases hi ha despres d'una pregunta i amb més a's que b's
+    # Simulacre (Mock)
+    @ X31205_ca Donats tres nombres diferents, escriure el que no és ni màxim ni mínim
+    @ X26208_ca Rectangles (3)
+      X15059_ca Totes Creixents
+    @ X57448_ca Repeticions de bases
+  09 - Exàmens Parcials Anteriors
+    # Parcial 2024 Tardor - Torn 1
+      V43542_ca Mà de Poker
+      T80784_ca Nombres bicolor
+    @ V43042_ca N-Poker consecutiu
+    @ Z98456_ca Enumera nombres bicolor
+    # Parcial 2024 Tardor - Torn 2
+      S44767_ca Millor Carta
+      V37339_ca Nombres entrepà
+    @ Z61488_ca Repeticions de Cartes
+    @ X48217_ca Enumera nombres entrepà
+    # Parcial 2025 Primavera
+      U43326_ca Diferència entre Nombres
+      T42335_ca Seqüència de Nombres Diferents
+      X39980_ca Màxim de Seqüències per Paritat
+      Z95902_ca Seqüència Pseudo Morse (I)
+    # Parcial 2025 Tardor - Torn1
+    @ T28896_ca Seqüència teulada
+      V84122_ca Codificar en Base64 (1)
+      T61086_ca Màxim d'una seqüència de racionals
+      W53973_ca Codificar en Base64 (2)
+    # Parcial 2025 Tardor - Torn 2
+      Z32581_ca Decodificar Base64 (1)
+    @ X28296_ca Mínim d'una seqüència de racionals
+    @ T77863_ca Decodificar Base64 (2)
+    @ U87666_ca Seqüència escala
+  10 - Recursion
+      P12509_ca Factorial recursiu
+      P51222_ca Nombre de dígits recursiu
+      P96965_ca Reducció de dígits
+      P56549_ca Canvis de base
+      P35537_ca Nombres creixents
+      P22467_ca Primers perfectes
+      P45102_ca Expressió completament parentitzada
+      X50141_ca Funció per engreixar nombres
+      P26041_ca Girant una llista de paraules (1)
+      P52926_ca Girant una llista de paraules (2)
+      P38877_ca Girant una llista de paraules (4)
+      P89336_ca Girant una llista de paraules (6)
+      P71398_ca Procediment per al dígit màxim i mínim
+      P62467_ca Barres (1)
+      P10694_ca Barres (3)
+      P20006_ca Expressió prefixada (1)
+    @ P85288_ca Torres de Hanoi
+  11 - Vectors
+      P14130_ca Igual a l'últim
+      P67268_ca Inversió de seqüències
+    @ P71310_ca Producte escalar
+      P11725_ca Cerca seqüencial en una taula
+      P24301_ca Concatenació de vectors
+      P50497_ca És un palíndrom?
+      P63414_ca Comptant freqüències
+      P87920_ca Com la suma dels demés (II)
+      P40129_ca Codis ISBN
+      P50036_ca Regla de Horner
+      P85480_ca Parells d'una seqüència (1)
+      P51153_ca Parells d'una seqüència (2)
+      P55760_ca Rebots
+      P98770_ca F011A. Vectors simpàtics
+    @ P89407_ca F004B. Productes estables
+    @ X96647_ca Vectors normalitzats
+    @ X41120_ca Vector muntanyos
+      X09467_ca Rampes
+    @ X01385_ca Diferents
+    @ P27152_es El valor de las letras
+    @ P29428_ca F002A. Infixos
+    @ P11868_ca Control C402C
+    @ P15030_ca Control C402E
+      X25396_ca Mot llarg i lletres que no apareixen
+      X20419_ca Longitud mitjana i lletra mes frequent
+    @ X85811_en Write first-last and so on elements
+    @ P66047_ca F003B. Nombres bessons
+  12 - Multidimensional Vectors
+    @ P28318_ca Files i columnes
+    @ P27498_ca Matriu transposta
+    @ P88905_ca Productes de matrius qualssevol
+    @ P52233_ca Matrius de paraules
+    @ P18660_ca Sopa de lletres
+      P45829_ca Camps
+      P92844_ca Rectangle contenidor
+    @ X17276_ca Diagonals creixents
+    @ P45484_ca Quadrat màgic
+    @ X12847_ca Barquets (1)
+      P71711_ca Ziga-zaga
+    @ P67340_ca F010B. Els alfils amenaçadors
+    @ P16893_ca És la solució d'un Sudoku?
+    @ P69316_ca Matriu de Haskel
+  13 - Data structures (Tuples)
+      P46254_ca Distància entre dos punts
+      P45616_ca Rellotge
+      P56358_ca Sumar i restar un segon
+      P11141_ca Estudiants
+    @ P85696_ca Racionals (1)
+    @ P84584_ca Racionals (2)
+    @ P53361_ca Racionals (3)
+    @ P26141_ca Racionals (4)
+      P93090_ca F008B. Suma de fraccions
+    @ P84786_ca Cercles (1)
+    @ P56635_ca Rectangles (1)
+    @ P14343_ca Jutge (1)
+    @ P81104_ca F001A. Alumnes de la FIPS
+    @ P16175_ca F002B. Vectors comprimits
+    @ P12284_ca Paraules més freqüents
+    @ X82451_en Point inside a rectangle
+    @ P24730_ca Parvulari
+    @ P30170_ca Paraules repetides
+    @ X96647_ca Vectors normalitzats
+    @ X44729_en Stamps II
+    @ S24486_ca Suma de fraccions
+  14 - Fundamental Algorithms & Advanced Exercises
+    @ P81966_ca Cerca dicotòmica
+    @ P29094_ca Posició del màxim
+    @ P98179_ca Inserció en taula ordenada
+    @ P41412_ca Ordenació per inserció
+    @ P89124_ca Garbell d'Eratòstenes
+      P12675_ca Elements comuns
+    @ P46584_ca Diferència de taules
+    @ X13635_ca Mediateca Digital (II)
+    @ P77227_ca Salta, salta
+    @ P96529_ca Claus i parèntesis
+    @ P64555_ca F006B. Distància de Manhattan
+      X12559_en Reorganize a vector
+    @ P71916_ca Anagrames
+    @ P26100_ca El joc de la vida (1)
+    @ P12284_ca Paraules més freqüents
+  15 - Exam Exercises
+    @ X63242_ca Cumuls
+    @ X64717_ca Comptatge de paraules
+    @ X70842_ca Nombres SevenThree
+    @ T78974_ca Dígits iguals consecutius (Recursiu)
+    @ X24885_ca Reducció d'enters
+    @ P16175_ca F002B. Vectors comprimits
+    @ S14772_ca Laberint
+    @ X10495_ca Segona columna més gran
+    @ X69097_ca Ordenació per files
+      V18998_ca Lliga de bàsquet
+    @ X15144_ca Wikipedia
+    @ W75823_ca Bocins Iguals
+    @ X39285_ca Fusió de vectors invertits
+    @ X31870_ca L'última posició
+      Z30313_ca Vector U
+    @ X93037_ca Cerca en llista ordenada
+  16 - Parcial Tardor 2026
+    @ Y13847_ca Equilibrats consecutius
+      Y40576_ca Tauler d'escacs
+      X63477_ca Nine game
+    @ X10545_ca Seven game
+      X42529_ca Capicues consecutius
+    @ U15515_ca Piràmide de dígits
