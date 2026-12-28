@@ -1,0 +1,12 @@
+# Credenciales de Jutge: nunca al repo
+credenciales.txt
+.DS_Store
+
+# Estado del descargador de enunciados
+.jutge-enunciats.json
+
+# Binarios compilados (se regeneran con g++)
+*.x
+*.out
+*.dSYM/
+soluciones/**/base
